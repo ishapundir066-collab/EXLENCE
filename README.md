@@ -14,7 +14,7 @@
 - 💬 **Doubt Chat** – Clear doubts in real-time.
 - 🌐 **Open Community** – Connect with peers and learn together.
 - 🗂️ **Notes Submission** – Submit and access study materials.
-- 🧠 **Focus Mode** – Study distraction-free with Pomodoro (coming soon).
+- 🧠 **Focus Mode** – Study distraction-free with Pomodoro.
 - 🧮 **Study Tools**:
   - Scientific Calculator
   - Digital Library (`library.php`)
